@@ -45,3 +45,10 @@ node_modules/
 build/
 dist/
 .cache/
+
+# Test files
+test_*.py
+*.pdf
+*.jpg
+*.mp3
+*.txt

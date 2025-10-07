@@ -152,7 +152,7 @@ export default function Upload() {
               or click to browse from your device
             </p>
             <p className="text-sm text-muted-foreground mb-6">
-              Supports PDF, DOCX, DOC, TXT, PNG, JPG, JPEG (Max 100MB)
+              Supports PDF, DOCX, DOC, TXT, PNG, JPG, JPEG, MP3, WAV (Max 100MB)
             </p>
             <Button
               type="button"
@@ -170,7 +170,7 @@ export default function Upload() {
             type="file"
             multiple
             onChange={handleFileInput}
-            accept=".pdf,.docx,.doc,.txt,.png,.jpg,.jpeg"
+            accept=".pdf,.docx,.doc,.txt,.png,.jpg,.jpeg,.mp3,.wav"
             className="hidden"
           />
         </div>
